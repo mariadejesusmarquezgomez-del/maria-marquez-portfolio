@@ -4,6 +4,23 @@
 
 ---
 
+## 0. Project Rules & Release Workflow (Mandatory for All Agents)
+
+1. **Local Review Before Publishing (Change → Local Check → GitHub + Vercel):**
+   * Whenever the owner requests changes to the website:
+     1. Apply the edits in `website/` (and run `npm.cmd run render-sheets` if any drawing PDF in `public/pdfs/` was added or updated).
+     2. Run `npm.cmd run build` and start/refresh the local preview server (`http://127.0.0.1:4173/` via `npm.cmd run preview -- --port 4173 --host 127.0.0.1`, or `npm.cmd run dev`) so the owner can review the changes locally first.
+     3. **Wait for the owner to check the local website and approve** before pushing live.
+     4. Once approved, publish to **both** live hosts:
+        * Commit and push to GitHub (`git push origin main`) so **GitHub Pages** rebuilds and goes live automatically.
+        * Deploy to **Vercel production** (`npx.cmd vercel deploy --prod --yes` — or verify the auto-deploy if GitHub-to-Vercel integration is enabled).
+     5. Verify both live URLs (`https://maria-marquez-portfolio.vercel.app` and `https://mariadejesusmarquezgomez-del.github.io/maria-marquez-portfolio/`) return `HTTP 200`.
+2. **No Public Phone Number:** Never display Maria's phone number on the website (to prevent spam). Contact channels on the site are Email and LinkedIn only.
+3. **Keep Source Archive Out of Git:** Never commit `../RESUME + PORTFOLIO/` (especially the 160 MB `.rvt` files), `node_modules/`, `dist/`, `.env.local`, or `.vercel/`.
+4. **Keep Handoff Context Current:** Update this `README.md` whenever pages, drawing sheets, resumes, or hosting settings change.
+
+---
+
 ## 1. Live Deployments & Infrastructure
 
 | Target | URL / Reference | Deployment Method |
