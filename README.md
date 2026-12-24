@@ -41,7 +41,7 @@
   * Fonts: `Space Grotesk` (display headings), `Inter` (body), `JetBrains Mono` (sheet codes, scales, schedules, coordinates).
 * **Privacy Rule (IMPORTANT):**
   * **Do NOT publish Maria's phone number on the website** (explicitly removed per user request to avoid spam). Contact section uses Email, LinkedIn, San Francisco Bay Area location, and Languages only.
-  * *Pending optional cleanup:* The static downloadable PDF/DOCX files inside `public/resumes/` and page 1 of `public/pdfs/portfolio-complete.pdf` still contain her original phone number inside the files themselves (the 14 individual drawing sheet PDFs do **not** contain her phone number).
+  * All 5 downloadable resumes in `public/resumes/` and `public/pdfs/portfolio-complete.pdf` have been updated to phone-free PDFs (verified zero phone occurrences across source code and PDFs).
 * **Source Copy Fixes Applied on Website:**
   * Fixed minor typos from the original PDF/DOCX source files (`"PORJECTS"` → `"Projects"`, TOC `"Intersección Vial Cañas – Belamar"` → actual Civil 3D sheet spelling `"Intersección Vial Cabañas – Vial Bellamar"`, `"3 in the Spain"` → `"3 in Spain"`).
 
@@ -62,7 +62,7 @@ website/
 │   ├── images/                         # 3 cover renders from PHOTOS COVER/
 │   ├── sheets/                         # 14 high-res PNG sheet previews (2200px–3576px wide)
 │   ├── pdfs/                           # 14 individual drawing PDFs + complete 17-page portfolio PDF
-│   └── resumes/                        # 5 role-tailored resumes (4 PDF + 1 DOCX)
+│   └── resumes/                        # 5 role-tailored resumes (all PDF, phone-free)
 └── src/
     ├── index.css                       # Tailwind v4 + CAD grid + .cad-blueprint-cyan / invert filters
     ├── App.tsx                         # Top-level state (discipline filter + lightbox modal)
@@ -102,8 +102,8 @@ website/
    * `C-03` Roadway Longitudinal Profiles (`civil3d-03-longitudinal-profile.pdf` — Vial Cabañas & Ramal 1, H 1:500 / V 1:50, data bands)
    * `C-04` Roadway & Drainage Cross-Sections (`civil3d-04-cross-sections.pdf` — Vial Bellamar & Ramal 1 + Cut/Fill Earthwork Tables)
    * `C-05` Box Culvert & Headwall Structure Details (`civil3d-05-culvert-details.pdf` — Est. 179+6.97, 61 × 1.0×1.0 m precast units, 41.29 m, takeoff table)
-5. **5 Tailored Resumes (`public/resumes/`):**
-   * `Maria_Marquez_CAD_BIM_Drafter_Resume.docx`
+5. **5 Tailored Resumes (`public/resumes/` — all phone-free PDFs):**
+   * `Maria_Marquez_CAD_BIM_Drafter_Resume.pdf`
    * `Maria_Marquez_BIM_VDC_Technician.pdf`
    * `Maria_Marquez_Plumbing_Fire_Protection_Designer.pdf`
    * `Maria_Marquez_Hydraulic_Civil3D_Designer.pdf`
@@ -161,6 +161,6 @@ npx.cmd vercel deploy --prod --yes
 * Live `HTTP 200` confirmed on HTML, sheet PNGs, and PDFs across both `https://maria-marquez-portfolio.vercel.app/` and `https://mariadejesusmarquezgomez-del.github.io/maria-marquez-portfolio/`.
 
 ### Suggested Future Enhancements (Optional)
-1. **Redact phone number inside downloadable files:** Replace the static files in `public/resumes/` and `public/pdfs/portfolio-complete.pdf` with web versions that omit the phone number, and save `Maria_Marquez_CAD_BIM_Drafter_Resume.docx` as a PDF so all 5 resumes are PDF.
-2. **Connect GitHub inside Vercel Settings:** Link `mariadejesusmarquezgomez-del/maria-marquez-portfolio` in Vercel → Settings → Git for zero-command auto-deploys on `git push`.
+1. **Connect GitHub inside Vercel Settings:** Link `mariadejesusmarquezgomez-del/maria-marquez-portfolio` in Vercel → Settings → Git for zero-command auto-deploys on `git push`.
+2. **Social Preview Card & Favicon:** Add an Open Graph preview image (`og:image`) and custom SVG blueprint favicon for LinkedIn sharing.
 3. **Custom Domain:** Optionally connect a personal domain (e.g., `mariamarquezbim.com`) in Vercel Domains or GitHub Pages.
